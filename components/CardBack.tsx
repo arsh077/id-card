@@ -23,16 +23,16 @@ export const CardBack: React.FC<CardBackProps> = ({ data }) => {
              }}>
         </div>
 
-        <div className="flex-1 p-5 flex flex-col justify-between relative z-10">
+        <div className="flex-1 px-4 py-3 flex flex-col justify-between relative z-10">
             {/* Top Info */}
-            <div className="text-center space-y-2">
-               {data.logoImage ? (
-                 <img src={data.logoImage} alt="Logo" className="mx-auto h-6 w-6 object-contain" />
-               ) : null}
-               <h3 className="font-serif text-lg font-bold text-gray-900 tracking-wide border-b pb-2 border-gray-200 inline-block px-4">
+            <div className="text-center space-y-1">
+               {data.logoImage && (
+                 <img src={data.logoImage} alt="Logo" className="mx-auto h-8 object-contain mb-1" />
+               )}
+               <h3 className="font-serif text-lg font-bold text-gray-900 tracking-wide border-b pb-1 border-gray-200 inline-block px-4">
                  LEGAL SUCCESS INDIA
                </h3>
-               <div className="text-[0.55rem] text-gray-600 space-y-0.5">
+               <div className="text-[0.5rem] text-gray-600 space-y-0.5">
                   <p className="flex items-center justify-center gap-1">
                     <MapPin className="w-2 h-2 text-gold-600" />
                     8/5 Mominpore Road, Kolkata 700023
@@ -49,17 +49,17 @@ export const CardBack: React.FC<CardBackProps> = ({ data }) => {
             </div>
 
             {/* Bottom Section */}
-            <div className="flex justify-between items-end mt-2">
-                <div className="text-[0.45rem] text-gray-400 max-w-[60%] leading-relaxed">
+            <div className="flex justify-between items-end mt-1">
+                <div className="text-[0.4rem] text-gray-400 max-w-[65%] leading-tight">
                    <p className="font-bold text-gray-900 mb-0.5">Terms & Conditions</p>
                    <p>This card is property of Legal Success India. If found, please return to the address mentioned above. Unauthorized use is strictly prohibited.</p>
                 </div>
 
                 <div className="flex flex-col items-center">
-                    <div className="bg-white p-1 border border-gray-100 shadow-sm">
+                    <div className="bg-white p-0.5 border border-gray-100 shadow-sm">
                         <QRCodeSVG 
                             value={qrValue} 
-                            size={55} 
+                            size={45} 
                             level="M"
                             fgColor="#000000"
                             bgColor="#ffffff"
